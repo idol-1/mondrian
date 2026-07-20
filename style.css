@@ -1,0 +1,22 @@
+.box{
+    background-color: aqua;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid: gap 15px; ;
+    height: 100px;
+}
+.item{ background-color: brown;
+    font-family: 'Courier New', Courier, monospace;
+color: bisque;
+text-align: center;}
+
+
+.coin1{grid-column-start: 1;
+    grid-column-end: 3;}
+
+.coin2{grid-row-start: 2;
+        grid-row-end: 4;
+        grid-column-start:1;
+        grid-column-end: 4;
+    color: aqua;}
+        
